@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>快启获客 · 线索管理列表页</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <h1 class="topbar-title">快启获客 · 线索管理</h1>
+    <div class="search-box">
+      <input id="searchInput" type="search" placeholder="搜索企业名称 / 联系人 / 电话" aria-label="搜索线索" />
+    </div>
+  </div>
+</header>
+
+<main class="page">
+  <section class="card">
+    <div class="filter-bar">
+      <label class="filter-item">行业
+        <select id="industryFilter" aria-label="按行业筛选">
+          <option value="">全部行业</option>
+        </select>
+      </label>
+      <label class="filter-item">地区
+        <select id="regionFilter" aria-label="按地区筛选">
+          <option value="">全部地区</option>
+        </select>
+      </label>
+      <label class="filter-item">跟进状态
+        <select id="statusFilter" aria-label="按跟进状态筛选">
+          <option value="">全部状态</option>
+        </select>
+      </label>
+      <button id="resetBtn" class="btn btn-ghost" type="button">重置</button>
+      <span id="resultCount" class="result-count">共 28 条线索</span>
+    </div>
+  </section>
+
+  <section class="card table-card">
+    <div class="table-scroll">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th class="col-check"><input id="checkAll" type="checkbox" aria-label="全选本页线索" /></th>
+            <th>公司名称</th>
+            <th>行业</th>
+            <th>地区</th>
+            <th>联系人</th>
+            <th>电话</th>
+            <th>来源</th>
+            <th>线索评分</th>
+            <th>跟进状态</th>
+            <th>负责人</th>
+            <th>更新时间</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+    <div id="emptyState" class="empty-state" hidden>没有符合条件的线索，换个条件试试。</div>
+    <div class="pagination">
+      <button id="prevPage" class="btn btn-ghost" type="button">上一页</button>
+      <span id="pageInfo" class="page-info">第 1 / 3 页</span>
+      <button id="nextPage" class="btn btn-ghost" type="button">下一页</button>
+    </div>
+  </section>
+
+  <p class="hint">本地运行：直接用浏览器打开 <code>index.html</code> 即可，无构建步骤；当前为 28 条测试数据，真实项目里换成接口返回的 JSON。</p>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
