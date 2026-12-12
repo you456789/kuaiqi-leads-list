@@ -2,7 +2,7 @@
 
 用 AI 协作独立交付的 B 端页面 1:1 还原练习（Design Engineer 学习计划 · 阶段一项目）。
 
-- **在线 demo**：（待部署后填写）
+- **在线 demo**：https://you456789.github.io/kuaiqi-leads-list/
 - **AI 工具**：（待填写：Claude / Cursor / v0）
 - **技术栈**：纯 HTML / CSS / JS，无框架
 

@@ -4,8 +4,8 @@
 
 ## 工具
 - AI 工具：（Claude / Cursor / v0，填实际用的）
-- 在线 demo：（部署后填 URL）
-- 源码仓库：（GitHub 链接）
+- 在线 demo：https://you456789.github.io/kuaiqi-leads-list/
+- 源码仓库：https://github.com/you456789/kuaiqi-leads-list
 
 ## 任务拆分：第一个 prompt 写了什么
 - （粘贴你发给 AI 的第一条指令原文）
